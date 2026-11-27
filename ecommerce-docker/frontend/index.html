@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NOVA — thoughtful essentials for everyday life.">
+  <title>NOVA — Everyday, elevated</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">N</span> NOVA<span class="brand-dot">.</span></a>
+  <nav class="desktop-nav"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#benefits">Why NOVA</a></nav>
+  <button class="cart-button" id="open-cart" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="eyebrow-line"></span> CURATED FOR YOUR EVERYDAY</span>
+      <h1>Good things.<br><em>Better living.</em></h1>
+      <p>Thoughtful essentials, timeless design, and little upgrades that make every day feel a bit more special.</p>
+      <a class="primary-button" href="#shop">Explore collection <span>↗</span></a>
+      <div class="hero-note"><span class="note-stars">★★★★★</span><span>Loved by people with good taste</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-image"></div>
+      <div class="floating-card"><span class="floating-label">THE NOVA EDIT</span><strong>Less, but<br>much better.</strong><span class="floating-arrow">↗</span></div>
+      <span class="hero-index">01 — 06 / EVERYDAY OBJECTS</span>
+    </div>
+  </section>
+
+  <section class="trust-strip" id="benefits">
+    <div><span class="trust-icon">✳</span><span>Thoughtfully selected</span></div>
+    <div><span class="trust-icon">↗</span><span>Easy, secure checkout</span></div>
+    <div><span class="trust-icon">♡</span><span>Made for everyday life</span></div>
+  </section>
+
+  <section class="shop-section" id="shop">
+    <div class="section-heading">
+      <div><span class="eyebrow">THE COLLECTION</span><h2>Find your <em>everyday.</em></h2></div>
+      <p>Useful things. Beautifully considered.<br>Find something you’ll reach for daily.</p>
+    </div>
+    <div class="shop-toolbar">
+      <div class="filters" id="filters"><button class="filter active" data-category="All">All items</button></div>
+      <span class="product-count" id="product-count">Loading collection…</span>
+    </div>
+    <div class="product-grid" id="product-grid"><div class="loading-state">Curating the collection…</div></div>
+  </section>
+
+  <section class="story-section" id="story">
+    <div class="story-image"></div>
+    <div class="story-copy"><span class="eyebrow">A LITTLE MORE INTENTIONAL</span><h2>Make room for<br><em>what matters.</em></h2><p>NOVA is built around a simple idea: the things you use every day should work beautifully, feel considered, and last beyond a trend.</p><a href="#shop" class="text-link">Discover the collection <span>↗</span></a></div>
+  </section>
+
+  <section class="newsletter">
+    <span class="eyebrow">THE GOOD LIST</span><h2>A little inspiration.<br><em>Every now and then.</em></h2><p>Our newsletter form is a visual demo in this portfolio build.</p>
+    <form id="newsletter-form"><input type="email" placeholder="Your email address" required><button type="submit">Join us ↗</button></form>
+    <small id="newsletter-message"></small>
+  </section>
+</main>
+
+<footer><a class="brand" href="#"><span class="brand-mark">N</span> NOVA<span class="brand-dot">.</span></a><span>Thoughtful essentials for everyday life.</span><span>© 2026 NOVA Store</span></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+  <div class="drawer-header"><div><span class="eyebrow">YOUR SELECTION</span><h3>Your bag <span id="drawer-count">(0)</span></h3></div><button class="icon-button" id="close-cart" aria-label="Close cart">×</button></div>
+  <div class="cart-items" id="cart-items"><div class="empty-cart">Your bag is waiting for something good.</div></div>
+  <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">EGP 0</strong></div><p>Shipping and taxes are calculated at checkout.</p><button class="primary-button checkout-button" id="checkout-button">Continue to checkout <span>↗</span></button></div>
+</aside>
+
+<div class="modal-wrap" id="checkout-modal">
+  <div class="modal">
+    <div class="modal-heading"><div><span class="eyebrow">ALMOST YOURS</span><h3>Checkout</h3></div><button class="icon-button" id="close-checkout">×</button></div>
+    <div id="checkout-content">
+      <form id="checkout-form" class="checkout-form">
+        <label>Full name<input name="name" autocomplete="name" required placeholder="Your full name"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Shipping address<textarea name="address" rows="3" required placeholder="Street, city, country"></textarea></label>
+        <div class="checkout-total"><span>Order total</span><strong id="checkout-total">EGP 0</strong></div>
+        <button class="primary-button" type="submit">Place order <span>↗</span></button>
+      </form>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/assets/app.js"></script>
+</body></html>
